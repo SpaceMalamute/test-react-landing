@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "kanbai": {
+      "command": "/Users/mehdi.chaabi/Developer/kanbai-rebirth/node_modules/.pnpm/electron@41.0.2/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron",
+      "args": [
+        "/Users/mehdi.chaabi/Developer/kanbai-rebirth/out/main/mcp-server.js"
+      ],
+      "env": {
+        "KANBAI_WORKSPACE_ID": "7e569755-3134-428b-96a5-3bed02b83b81",
+        "KANBAI_DB_PATH": "/Users/mehdi.chaabi/Library/Application Support/kanbai/kanbai.db",
+        "ELECTRON_RUN_AS_NODE": "1"
+      }
+    }
+  }
+}

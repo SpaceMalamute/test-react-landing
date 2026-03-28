@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Primary: Sage Green (nature, bienveillance) ── */
+  --color-sage-50: #f2f5f0;
+  --color-sage-100: #e0e8da;
+  --color-sage-200: #c2d1b6;
+  --color-sage-300: #9fb68e;
+  --color-sage-400: #7d9a6a;
+  --color-sage-500: #628251;
+  --color-sage-600: #4d6840;
+  --color-sage-700: #3e5434;
+  --color-sage-800: #33442b;
+  --color-sage-900: #2b3825;
+
+  /* ── Secondary: Cream / Beige (douceur, chaleur) ── */
+  --color-cream-50: #fefcf7;
+  --color-cream-100: #fcf7ed;
+  --color-cream-200: #f7edda;
+  --color-cream-300: #f0e0c2;
+  --color-cream-400: #e5cea0;
+  --color-cream-500: #d9ba7e;
+
+  /* ── Accent: Terracotta / Soft orange (énergie positive) ── */
+  --color-terracotta-50: #fef4ee;
+  --color-terracotta-100: #fce5d5;
+  --color-terracotta-200: #f8c7aa;
+  --color-terracotta-300: #f2a174;
+  --color-terracotta-400: #ea7c44;
+  --color-terracotta-500: #e0632a;
+  --color-terracotta-600: #c74d1f;
+  --color-terracotta-700: #a53b1b;
+
+  /* ── Text: Dark brown (pas de noir pur — plus doux) ── */
+  --color-brown-50: #faf8f6;
+  --color-brown-100: #f0ebe6;
+  --color-brown-200: #ddd4ca;
+  --color-brown-300: #bfb0a0;
+  --color-brown-400: #9c8772;
+  --color-brown-500: #7a6550;
+  --color-brown-600: #5c4a3a;
+  --color-brown-700: #473929;
+  --color-brown-800: #362b1f;
+  --color-brown-900: #2a2018;
+
+  /* ── Typography ── */
+  --font-heading: "DM Serif Display", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-brown-800);
+}
+
+/* Accessibility: visible focus ring for keyboard navigation */
+:focus-visible {
+  outline: 3px solid var(--color-sage-500);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Skip link for keyboard users */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  padding: 0.75rem 1.5rem;
+  background: var(--color-sage-700);
+  color: #fff;
+  border-radius: 0 0 0.5rem 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0;
+}
